@@ -1,0 +1,126 @@
+:root {
+    --primary: #27ae60;
+    --danger: #e74c3c;
+    --dark: #2c3e50;
+    --bg: #f0f2f5;
+    --white: #ffffff;
+}
+
+body {
+    font-family: 'Inter', -apple-system, sans-serif;
+    background-color: var(--bg);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 500px;
+}
+
+.calculator-card {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+h1 {
+    text-align: center;
+    margin: 0;
+    color: var(--dark);
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+}
+
+.input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.input-field {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-bottom: 5px;
+    color: #555;
+}
+
+input {
+    padding: 12px;
+    border: 2px solid #eee;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: var(--primary);
+}
+
+.divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 25px 0;
+}
+
+/* CENTERED RECEIPT STYLING */
+#output {
+    background: #fafafa;
+    border: 1px dashed #bbb;
+    padding: 20px;
+    border-radius: 8px;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    white-space: pre;
+    color: #333;
+    
+    /* Centering logic */
+    display: block;
+    margin: 0 auto; 
+    width: fit-content; 
+    text-align: left; /* Math stays aligned left inside the centered box */
+}
+
+.actions {
+    margin-top: 25px;
+}
+
+.btn-reset {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    background: #f8d7da;
+    color: var(--danger);
+    transition: 0.2s;
+}
+
+.btn-reset:hover {
+    background: var(--danger);
+    color: white;
+}
+
+@media (max-width: 400px) {
+    .input-grid {
+        grid-template-columns: 1fr;
+    }
+}

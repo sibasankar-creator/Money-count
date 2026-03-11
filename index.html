@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Money Counter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="main-container">
+    <div class="calculator-card">
+        <h1>Cash Counter</h1>
+        <p class="subtitle">Indian Denomination Calculator</p>
+
+        <div class="input-grid">
+            <div class="input-field">
+                <label>₹500</label>
+                <input type="number" id="n500" placeholder="0" inputmode="numeric" oninput="calculate()">
+            </div>
+            <div class="input-field">
+                <label>₹200</label>
+                <input type="number" id="n200" placeholder="0" inputmode="numeric" oninput="calculate()">
+            </div>
+            <div class="input-field">
+                <label>₹100</label>
+                <input type="number" id="n100" placeholder="0" inputmode="numeric" oninput="calculate()">
+            </div>
+            <div class="input-field">
+                <label>₹50</label>
+                <input type="number" id="n50" placeholder="0" inputmode="numeric" oninput="calculate()">
+            </div>
+            <div class="input-field">
+                <label>₹20</label>
+                <input type="number" id="n20" placeholder="0" inputmode="numeric" oninput="calculate()">
+            </div>
+            <div class="input-field">
+                <label>₹10</label>
+                <input type="number" id="n10" placeholder="0" inputmode="numeric" oninput="calculate()">
+            </div>
+        </div>
+
+        <hr class="divider">   
+        
+        <div class="receipt-section">
+            <pre id="output">Total Amount: ₹0</pre>
+        </div>
+
+        <div class="actions">
+            <button class="btn-reset" onclick="resetCounter()">Clear All</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
